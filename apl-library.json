@@ -1,20 +1,20 @@
 {
-  "name": "inscriptis",
-  "package": "inscriptis",
-  "version": "1.0.0",
-  "title": "مكتبة inscriptis — مكتبة inscriptis للغة APL للغة APL",
-  "description": "مكتبة inscriptis للغة APL. كلمات عربية للغة APL تلف حزمة inscriptis.",
-  "entry": "inscriptis_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "inscriptis"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "inscriptis"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-inscriptis"
+ "name": "inscriptis",
+ "package": "inscriptis",
+ "version": "1.0.0",
+ "title": "مكتبة inscriptis للغة APL",
+ "description": "مكتبة inscriptis للغة APL. كلمات عربية للغة APL تلف حزمة inscriptis.",
+ "entry": "inscriptis_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "inscriptis"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "inscriptis"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-inscriptis"
 }
