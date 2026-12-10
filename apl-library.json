@@ -3,7 +3,7 @@
  "package": "inscriptis",
  "version": "1.0.0",
  "title": "مكتبة inscriptis للغة APL",
- "description": "مكتبة inscriptis للغة APL. كلمات عربية للغة APL تلف حزمة inscriptis.",
+ "description": "تحويل HTML إلى نص بأسماء عربية: استخراج الأسطح والتعليقات.",
  "entry": "inscriptis_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
